@@ -48,7 +48,7 @@ You don't have to use both just to use one; they just have to be the correct dat
 }
 ```
 ##### help: function
-This will return a short thank you message and a "TL;DR" of how to use ShowhornJS
+This will return a short thank you message and a "TL;DR" of how to use ShoehornJS
 
 ##### trueType: function(value)
 This will return a string of the true datatype of a given `value`, with the first letter of that datatype being capitalized. Normally in JS datatypes returned from `typeof` would be all lowercased, but... I just liked it this way so that's why I made the first letter uppercase.
@@ -65,19 +65,19 @@ This is meant more for internal use for the error handling, but if you feel so i
 It simply prints a message stating that `wantedType` (a string) was expected, but instead received value (the actual value, not datatype) of a type.
 
 ##### Object: function(value)
-Returns `value` if it is an object. If it's not an object (as determind by `trueType`) it will log an error and return an empty object.
+Returns `value` if it is an object. If it's not an object (as determined by `trueType`) it will log an error and return an empty object.
 
 ##### Array: function(value)
-Returns `value` if it is an array. If it's not an array (as determind by `trueType`) it will log an error and return an empty array.
+Returns `value` if it is an array. If it's not an array (as determined by `trueType`) it will log an error and return an empty array.
 
 ##### String: function(value)
-Returns `value` if it is a string. If it's not an string (as determind by `trueType`) it will log an error and return an empty string.
+Returns `value` if it is a string. If it's not an string (as determined by `trueType`) it will log an error and return an empty string.
 
 ##### Bool: function(value)
-Returns `value` if it is an boolean. If it's not an boolean (as determind by `trueType`) it will log an error and return an empty boolean.
+Returns `value` if it is an boolean. If it's not an boolean (as determined by `trueType`) it will log an error and return an empty boolean.
 
 ##### Func: function(value)
-Returns `value` if it is a function. If it's not an function (as determind by `trueType`) it will log an error and return an empty function.
+Returns `value` if it is a function. If it's not an function (as determined by `trueType`) it will log an error and return an empty function.
 
 ##### Int: function(value)
 Returns `value` if it is a number. Float values are automatically rounded to the nearest whole number
@@ -87,7 +87,7 @@ Returns `value` if it is a number. Although, due to the values you may provide, 
 
 `fixedValue` will return a number value rounded to the n'th place (n, of course, being `fixedValue`).
 
-**Note: Neither `Int` or `Float` will throw an error for a number not being an integer of float. This lack of specificity is a limit of the JavaScript language**
+**Note: Neither `Int` or `Float` will throw an error for a number not being an integer of float. This lack of specificity is a limit of the JavaScript language. If you would like to check for these specific differences for numbers you may use the `trueType` function.**
 
 ***
 
